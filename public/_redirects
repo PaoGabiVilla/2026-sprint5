@@ -1,0 +1,5 @@
+# Sin este archivo, si un usuario entra a tu aplicación y presiona "F5" (refrescar) 
+# mientras está en la página de suscripciones, Netlify le daría un error. 
+# Con esta línea, Netlify entiende que debe dejar que React Router maneje la navegación.
+
+/* /index.html 200
